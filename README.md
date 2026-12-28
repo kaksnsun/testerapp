@@ -4,7 +4,7 @@ Tiiny PDF extracts selectable text from a PDF, summarizes it with the Tiiny mode
 
 ## Deploy on Tiiny Pocket
 
-Submit the GitHub repository and the branch containing `Dockerfile` and `compose.yaml` to the Tiiny Agent Store. If you use a private repository, give the review platform read access. The Compose service declares `tiiny.web.port` as container TCP port `8080`. Tiiny Pocket assigns the host port.
+Submit the GitHub repository and the branch containing `Dockerfile` and `docker-compose.yml` to the Tiiny Agent Store. If you use a private repository, give the review platform read access. The Compose service declares `tiiny.web.port` as container TCP port `8080`. Tiiny Pocket assigns the host port.
 
 The app reads `TIINY_BASE_URL` and `TIINY_API_KEY` from the server environment. The default URL is `http://host.docker.internal:8800/v1`. The device injects the API key at runtime. In the interface, select **Connect to Tiiny** to discover active models. Both text and speech can use the device default or a specific model.
 
